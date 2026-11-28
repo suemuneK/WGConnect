@@ -1,6 +1,6 @@
 # WGConnect
 
-**Smart WireGuard® VPN client for Android with automatic trusted Wi-Fi & cellular switching.**
+**Smart WireGuard® VPN client for Android with automatic trusted Wi-Fi & cellular switching.**  
 **安全なWi-Fiとモバイル回線を自動判別してVPNを自動接続・切断するAndroid向けWireGuard®クライアント**
 
 WGConnect monitors your network transitions in the background and automatically connects or disconnects your WireGuard® VPN tunnel based on whether you are on a registered "Trusted Wi-Fi" or an untrusted network.
