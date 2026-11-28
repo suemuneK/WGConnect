@@ -31,7 +31,7 @@ WGConnectは、自宅などの「安全なWi-Fi」と外出先の回線を自動
 
 ## Download / ダウンロード
 Download the latest APK from the [Releases](https://github.com/suemunek/WGConnect/releases) page.  
-最新のAPKファイルは [Releases](https://github.com) ページからダウンロードできます。
+最新のAPKファイルは [Releases](https://github.com/suemunek/WGConnect/releases) ページからダウンロードできます。
 
 ## Privacy Policy / プライバシーポリシー
 - [Privacy Policy](https://suemunek.github.io/wgconnect-privacy/)
