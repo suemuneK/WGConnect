@@ -38,4 +38,4 @@ Download the latest APK from the [Releases](https://github.com/suemunek/WGConnec
 
 ---
 *Note: WGConnect is an independent third-party client application and requires your own WireGuard® server configuration (.conf). "WireGuard" is a registered trademark of Jason A. Donenfeld.*  
-*※本アプリはサードパーティ製のWireGuard®クライアントです。ご利用にはご自身で用意されたWireGuardサーバーの設定情報（.conf）が必要です。「WireGuard」はJason A. Donenfeld氏の登録商標です。*
+*注記: 本アプリはサードパーティ製のWireGuard®クライアントです。ご利用にはご自身で用意されたWireGuardサーバーの設定情報（.conf）が必要です。「WireGuard」はJason A. Donenfeld氏の登録商標です。*
