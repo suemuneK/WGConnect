@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">WGConnect</string>
+
+    <!-- Top Bar & Main Actions -->
+    <string name="add_tunnel_btn">Add Tunnel</string>
+    <string name="add_tunnel_desc">Add Tunnel</string>
+    <string name="btn_excluded_apps">Excluded Apps (%1$d)</string>
+    <string name="excluded_apps_desc">Excluded Apps</string>
+    <string name="btn_processing">Processing…</string>
+    <string name="btn_disconnect_stop">Disconnect VPN (Stop Auto-Monitor)</string>
+    <string name="btn_add_tunnel_first">Please add a tunnel first</string>
+    <string name="btn_reconnect_recheck">Reconnect VPN / Re-check Monitor</string>
+    <string name="btn_start_auto_monitor">Start Auto-Monitor &amp; Connect VPN</string>
+    <string name="toast_rechecking_network">Re-checking network and attempting connection…</string>
+    <string name="btn_resume_vpn">Resume VPN Connection</string>
+    <string name="btn_pause_vpn">Pause VPN (Auto-resumes on network change)</string>
+
+    <!-- Status Card -->
+    <string name="physical_network_label">Physical Network (BASE): %1$s</string>
+    <string name="vpn_status_connected">VPN Status: Connected (UP)</string>
+    <string name="vpn_status_paused">VPN Status: Paused (Auto-resumes on network change)</string>
+    <string name="vpn_status_disconnected">VPN Status: Disconnected (DOWN)</string>
+    <string name="btn_trust_this_wifi">Trust This Wi-Fi</string>
+    <string name="toast_wifi_trusted">Added %1$s to trusted Wi-Fi</string>
+    <string name="btn_trusted_wifi_list">Trusted Wi-Fi (%1$d)</string>
+    <string name="stats_rx">Received (Rx): %1$s</string>
+    <string name="stats_tx">Sent (Tx): %1$s</string>
+    <string name="stats_last_handshake">Last Handshake: %1$s</string>
+    <string name="stats_handshake_elapsed">Handshake Elapsed: %1$s</string>
+    <string name="handshake_pending">Not established (Waiting)</string>
+    <string name="elapsed_hms">%1$dh %2$dm %3$ds</string>
+    <string name="elapsed_ms">%1$dm %2$ds</string>
+    <string name="elapsed_s">%1$ds</string>
+
+    <!-- Tunnel List -->
+    <string name="no_tunnels_title">No VPN tunnels registered</string>
+    <string name="no_tunnels_desc">Tap here or tap \"Add Tunnel\" at the top right to import a WireGuard config (.conf).</string>
+    <string name="registered_tunnels_header">Registered Tunnels (Tap to switch)</string>
+    <string name="toast_tunnel_switched">Switched to %1$s</string>
+    <string name="tunnel_selected">Selected</string>
+    <string name="delete_desc">Delete</string>
+
+    <!-- Trusted Wi-Fi Dialog -->
+    <string name="trusted_wifi_dialog_title">Registered Trusted Wi-Fi</string>
+    <string name="trusted_wifi_empty">No trusted Wi-Fi registered.\nConnect to a safe Wi-Fi such as your home network and tap \"Trust This Wi-Fi\" to add it.</string>
+    <string name="btn_close">Close</string>
+
+    <!-- Add Tunnel Dialog -->
+    <string name="add_tunnel_dialog_title">Add Tunnel</string>
+    <string name="btn_load_conf">Load .conf</string>
+    <string name="btn_close_paste">Close Paste Box</string>
+    <string name="btn_paste_raw">Paste Text</string>
+    <string name="label_paste_conf">Paste .conf content here</string>
+    <string name="btn_auto_fill_fields">Auto-fill fields below</string>
+    <string name="default_new_tunnel_name">New Tunnel</string>
+    <string name="error_file_read">Failed to read file: %1$s</string>
+    <string name="label_tunnel_name">Tunnel Name (e.g., Home Server) *</string>
+    <string name="section_interface">[Interface] (Fixed section)</string>
+    <string name="label_private_key">PrivateKey *</string>
+    <string name="label_address">Address (e.g., 10.0.0.2/32) *</string>
+    <string name="label_dns">DNS (Optional, e.g., 1.1.1.1)</string>
+    <string name="label_mtu">MTU (Optional)</string>
+    <string name="section_peer">[Peer] (Fixed section)</string>
+    <string name="label_public_key">PublicKey *</string>
+    <string name="label_preshared_key">PresharedKey (Optional)</string>
+    <string name="label_endpoint">Endpoint (e.g., ://example.com) *</string>
+    <string name="label_allowed_ips">AllowedIPs (e.g., 0.0.0.0/0, ::/0) *</string>
+    <string name="label_keepalive">PersistentKeepalive (sec, Optional)</string>
+    <string name="error_empty_tunnel_name">Please enter a tunnel name</string>
+    <string name="error_missing_required_fields">Please fill in all required fields marked with *</string>
+    <string name="error_invalid_conf_format">Invalid configuration format: %1$s</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Excluded Apps Dialog -->
+    <string name="excluded_apps_title">Select VPN Excluded Apps</string>
+    <string name="excluded_apps_desc_text">Checked apps will bypass the VPN and use your regular network connection.</string>
+    <string name="label_search_apps">Search by app or package name</string>
+    <string name="toast_excluded_saved">Saved excluded apps (%1$d)</string>
+
+    <!-- Battery Optimization Dialog -->
+    <string name="battery_dialog_title">Stabilize Background Operation</string>
+    <string name="battery_dialog_text">To automatically detect Wi-Fi and mobile network switches while the screen is off, we recommend selecting \"Unrestricted\" under Battery in App Info.</string>
+    <string name="btn_open_settings">Open Settings</string>
+    <string name="btn_later">Later</string>
+
+    <!-- Background Service & Network Status -->
+    <string name="net_status_checking">Checking network…</string>
+    <string name="net_status_disconnected">No active network</string>
+    <string name="net_status_switching">Disconnected / Switching</string>
+    <string name="net_status_cellular">Cellular Data</string>
+    <string name="net_status_stopped">Auto-monitor stopped</string>
+    <string name="net_status_no_tunnel">No tunnel configured. Please add and select a tunnel.</string>
+    <string name="toast_no_vpn_config">VPN configuration not found. Please add a tunnel.</string>
+    <string name="notif_channel_name">VPN Auto-Connect Monitor</string>
+    <string name="notif_channel_desc">Monitors Wi-Fi and mobile network changes to automatically control VPN</string>
+    <string name="notif_title">WGConnect Auto-Control</string>
+    <string name="notif_preparing">Preparing network monitor…</string>
+    <string name="notif_monitoring">Monitoring network (Auto VPN ON)</string>
+    <string name="notif_paused">VPN Paused (Auto-resumes on network change)</string>
+</resources>
+
+

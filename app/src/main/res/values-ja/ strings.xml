@@ -1,0 +1,101 @@
+<resources>
+    <string name="app_name">WGConnect</string>
+
+    <!-- Top Bar & Main Actions -->
+    <string name="add_tunnel_btn">add Tunnel</string>
+    <string name="add_tunnel_desc">トンネルを追加</string>
+    <string name="btn_excluded_apps">除外アプリ (%1$d)</string>
+    <string name="excluded_apps_desc">除外アプリ設定</string>
+    <string name="btn_processing">処理中…</string>
+    <string name="btn_disconnect_stop">VPNを切断（自動監視停止）</string>
+    <string name="btn_add_tunnel_first">先にトンネルを追加してください</string>
+    <string name="btn_reconnect_recheck">VPN再接続 / 監視再チェック</string>
+    <string name="btn_start_auto_monitor">VPN自動監視・接続を開始</string>
+    <string name="toast_rechecking_network">ネットワークを再確認して接続を試みます…</string>
+    <string name="btn_resume_vpn">一時停止を解除してVPN再接続</string>
+    <string name="btn_pause_vpn">VPNを一時停止 (PAUSE) ※回線切替で自動再開</string>
+
+    <!-- Status Card -->
+    <string name="physical_network_label">物理回線 (BASE): %1$s</string>
+    <string name="vpn_status_connected">VPN状態: 接続中 (UP)</string>
+    <string name="vpn_status_paused">VPN状態: 一時停止中（回線切替で自動再開）</string>
+    <string name="vpn_status_disconnected">VPN状態: 切断中 (DOWN)</string>
+    <string name="btn_trust_this_wifi">このWi-Fiを安全に登録</string>
+    <string name="toast_wifi_trusted">%1$s を安全なWi-Fiに登録しました</string>
+    <string name="btn_trusted_wifi_list">安全Wi-Fi一覧 (%1$d)</string>
+    <string name="stats_rx">受信 (Rx): %1$s</string>
+    <string name="stats_tx">送信 (Tx): %1$s</string>
+    <string name="stats_last_handshake">最終ハンドシェイク: %1$s</string>
+    <string name="stats_handshake_elapsed">ハンドシェイク経過時間: %1$s</string>
+    <string name="handshake_pending">未確立 (待機中)</string>
+    <string name="elapsed_hms">%1$d時間 %2$d分 %3$d秒</string>
+    <string name="elapsed_ms">%1$d分 %2$d秒</string>
+    <string name="elapsed_s">%1$d秒</string>
+
+    <!-- Tunnel List -->
+    <string name="no_tunnels_title">VPNトンネルが登録されていません</string>
+    <string name="no_tunnels_desc">ここをタップするか、右上の「add Tunnel」から WireGuard の設定（.conf）を追加してください。</string>
+    <string name="registered_tunnels_header">登録済みトンネル（タップで切替）</string>
+    <string name="toast_tunnel_switched">%1$s に切り替えました</string>
+    <string name="tunnel_selected">選択中</string>
+    <string name="delete_desc">削除</string>
+
+    <!-- Trusted Wi-Fi Dialog -->
+    <string name="trusted_wifi_dialog_title">登録済みの安全なWi-Fi</string>
+    <string name="trusted_wifi_empty">登録されているWi-Fiはありません。\n自宅などの安全なWi-Fiに接続した状態で「このWi-Fiを安全に登録」を押すと追加できます。</string>
+    <string name="btn_close">閉じる</string>
+
+    <!-- Add Tunnel Dialog -->
+    <string name="add_tunnel_dialog_title">トンネルの追加</string>
+    <string name="btn_load_conf">.conf読込</string>
+    <string name="btn_close_paste">貼付欄を閉じる</string>
+    <string name="btn_paste_raw">テキスト一括貼付</string>
+    <string name="label_paste_conf">.conf の内容をここに貼り付け</string>
+    <string name="btn_auto_fill_fields">下の各項目へ自動振り分け</string>
+    <string name="default_new_tunnel_name">新規トンネル</string>
+    <string name="error_file_read">ファイルの読み込みに失敗しました: %1$s</string>
+    <string name="label_tunnel_name">トンネル名（例: 自宅サーバー）*</string>
+    <string name="section_interface">[Interface]（変更不可の固定セクション）</string>
+    <string name="label_private_key">PrivateKey *</string>
+    <string name="label_address">Address（例: 10.0.0.2/32）*</string>
+    <string name="label_dns">DNS（任意・例: 1.1.1.1）</string>
+    <string name="label_mtu">MTU（任意・空欄可）</string>
+    <string name="section_peer">[Peer]（変更不可の固定セクション）</string>
+    <string name="label_public_key">PublicKey *</string>
+    <string name="label_preshared_key">PresharedKey（任意・空欄可）</string>
+    <string name="label_endpoint">Endpoint（例: ://example.com）*</string>
+    <string name="label_allowed_ips">AllowedIPs（例: 0.0.0.0/0, ::/0）*</string>
+    <string name="label_keepalive">PersistentKeepalive（秒・任意）</string>
+    <string name="error_empty_tunnel_name">トンネル名を入力してください</string>
+    <string name="error_missing_required_fields">* の付いた必須項目をすべて入力してください</string>
+    <string name="error_invalid_conf_format">入力値の書式が正しくありません: %1$s</string>
+    <string name="btn_save">保存</string>
+    <string name="btn_cancel">キャンセル</string>
+
+    <!-- Excluded Apps Dialog -->
+    <string name="excluded_apps_title">VPN除外アプリの選択</string>
+    <string name="excluded_apps_desc_text">チェックを入れたアプリはVPNを通らず通常の回線で通信します。</string>
+    <string name="label_search_apps">アプリ名・パッケージ名で検索</string>
+    <string name="toast_excluded_saved">除外アプリを保存しました（%1$d件）</string>
+
+    <!-- Battery Optimization Dialog -->
+    <string name="battery_dialog_title">バックグラウンド動作の安定化</string>
+    <string name="battery_dialog_text">画面消灯中もWi-Fiやモバイル回線の切り替えを自動で検知するため、アプリ設定の「バッテリー」から「制限なし」を選択することをおすすめします。</string>
+    <string name="btn_open_settings">設定を開く</string>
+    <string name="btn_later">あとで</string>
+
+    <!-- Background Service & Network Status -->
+    <string name="net_status_checking">確認中…</string>
+    <string name="net_status_disconnected">接続回線無し</string>
+    <string name="net_status_switching">未接続 / 切り替え中</string>
+    <string name="net_status_cellular">モバイルデータ通信</string>
+    <string name="net_status_stopped">自動監視停止中</string>
+    <string name="net_status_no_tunnel">トンネル設定がありません。画面からトンネルを追加・選択してください。</string>
+    <string name="toast_no_vpn_config">VPN設定が見つかりません。トンネルを追加してください。</string>
+    <string name="notif_channel_name">VPN自動接続モニター</string>
+    <string name="notif_channel_desc">Wi-Fiとモバイル回線の切り替えを監視してVPNを自動制御します</string>
+    <string name="notif_title">WGConnect 自動制御</string>
+    <string name="notif_preparing">ネットワーク監視を準備中…</string>
+    <string name="notif_monitoring">ネットワーク監視中（自動VPN制御ON）</string>
+    <string name="notif_paused">VPN一時停止中（回線切替で自動再開）</string>
+</resources>
