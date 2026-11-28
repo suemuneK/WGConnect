@@ -30,7 +30,7 @@ WGConnectは、自宅などの「安全なWi-Fi」と外出先の回線を自動
   広告やアクセス解析は一切含まず、秘密鍵や設定情報が外部サーバーへ送信されることはありません。
 
 ## Download / ダウンロード
-Download the latest APK from the [Releases](https://github.com/suemunek/WGConnect/releases) page.
+Download the latest APK from the [Releases](https://github.com/suemunek/WGConnect/releases) page.  
 最新のAPKファイルは [Releases](https://github.com) ページからダウンロードできます。
 
 ## Privacy Policy / プライバシーポリシー
