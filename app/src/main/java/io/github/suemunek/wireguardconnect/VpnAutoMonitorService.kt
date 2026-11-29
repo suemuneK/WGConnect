@@ -83,16 +83,23 @@ class VpnAutoMonitorService : android.app.Service() {
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         val initialNotification = buildNotification(getString(R.string.notif_preparing))
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-            startForeground(
-                NOTIFICATION_ID,
-                initialNotification,
-                ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION
-            )
-        } else {
-            startForeground(NOTIFICATION_ID, initialNotification)
+        try {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                startForeground(
+                    NOTIFICATION_ID,
+                    initialNotification,
+                    ServiceInfo.FOREGROUND_SERVICE_TYPE_LOCATION
+                )
+            } else {
+                startForeground(NOTIFICATION_ID, initialNotification)
+            }
+        } catch (e: Exception) {
+            // Android 14+ で再起動直後などのバックグラウンド起動制限に該当した場合は
+            // アプリをクラッシュさせずに静かに終了する（ロック解除やアプリ起動時に再試行される）
+            isRunning = false
+            stopSelf()
+            return START_NOT_STICKY
         }
-
         if (intent?.action == ACTION_STOP) {
             isRunning = false
             autoController?.stopMonitoring()
