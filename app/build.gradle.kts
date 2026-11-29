@@ -47,6 +47,11 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
         isCoreLibraryDesugaringEnabled = true
     }
+    dependenciesInfo {
+        // Disables dependency metadata when building APKs (required for F-Droid)
+        includeInApk = false
+        includeInBundle = false
+    }
 }
 kotlin {
     compilerOptions {

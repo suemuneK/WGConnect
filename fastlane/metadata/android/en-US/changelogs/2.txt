@@ -1,0 +1,2 @@
+- Fixed an issue where the app could crash on device reboot or app update (Android 14–16 background start restrictions & pre-unlock handling).
+- Added USER_UNLOCKED receiver handling for smooth auto-resume after reboot.

@@ -1,0 +1,15 @@
+WGConnect is a clean, reliable WireGuard® VPN client for Android designed to automatically protect your connection whenever you leave a trusted network.
+
+No more forgetting to turn your VPN on at public Wi-Fi hotspots or turning it off at home. WGConnect monitors your network transitions in the background and handles the connection seamlessly.
+
+[Key Features]
+• Smart Auto-Connect & Disconnect: Automatically enables VPN on cellular data or untrusted public Wi-Fi, and disconnects when connected to your registered Trusted Wi-Fi.
+• Strict Trusted Wi-Fi Verification: Identifies trusted networks using both SSID and BSSID (access point MAC address) to prevent spoofing from identical network names.
+• Safe Pause & Auto-Resume: Temporarily pause your VPN with one tap—WGConnect automatically resumes protection the next time your network changes.
+• At-a-Glance Status Dashboard: Clearly displays your physical network (BASE), VPN tunnel state, Rx/Tx traffic, and handshake status with intuitive color coding.
+• Error-Proof Tunnel Setup: Import .conf files or paste configurations directly. Fixed [Interface] and [Peer] structures prevent accidental syntax errors.
+• Split Tunneling (Excluded Apps): Easily select specific apps to bypass the VPN and use your regular network connection.
+• Zero Data Collection: No ads, no analytics, and no external servers. All keys and settings stay strictly on your device.
+
+* Note: WGConnect is a third-party client application and requires your own WireGuard® server configuration (.conf). "WireGuard" is a registered trademark of Jason A. Donenfeld.
+

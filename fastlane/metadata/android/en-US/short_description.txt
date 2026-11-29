@@ -1,0 +1,1 @@
+Smart WireGuard® VPN client with automatic trusted Wi-Fi & cellular switching.
