@@ -30,6 +30,20 @@ WGConnectは、自宅などの「安全なWi-Fi」と外出先の回線を自動
   広告やアクセス解析は一切含まず、秘密鍵や設定情報が外部サーバーへ送信されることはありません。
 
 ## Download / ダウンロード
+
+### Obtainium (Automatic Updates / 自動アップデート対応)
+
+You can install WGConnect and receive automatic updates directly from GitHub Releases using [Obtainium](https://github.com).  
+[Obtainium](https://github.com) を使うと、GitHub Releases から直接アプリをインストールし、新しいバージョンの通知・アップデートを受け取ることができます。
+
+[<img src="https://github.com/blob/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="54">](https://imranr.dev)
+
+1. Install **Obtainium** on your Android device. / Android 端末に **Obtainium** をインストールします。
+2. Tap the **Get it on Obtainium** badge above (or add `https://github.com/suemuneK/WGConnect` manually). / 上の **Get it on Obtainium** バッジをタップします（または `https://github.com/suemuneK/WGConnect` を手動追加します）。
+3. Tap **Add** and then **Install**. / **追加（Add）** を押し、**インストール（Install）** をタップします。
+
+### Manual APK Download / APK を手動でダウンロード
+
 Download the latest APK from the [Releases](https://github.com/suemunek/WGConnect/releases) page.  
 最新のAPKファイルは [Releases](https://github.com/suemunek/WGConnect/releases) ページからダウンロードできます。
 
