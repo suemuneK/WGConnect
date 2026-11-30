@@ -33,10 +33,10 @@ WGConnectは、自宅などの「安全なWi-Fi」と外出先の回線を自動
 
 ### Obtainium (Automatic Updates / 自動アップデート対応)
 
-You can install WGConnect and receive automatic updates directly from GitHub Releases using [Obtainium](https://github.com).  
-[Obtainium](https://github.com) を使うと、GitHub Releases から直接アプリをインストールし、新しいバージョンの通知・アップデートを受け取ることができます。
+You can install WGConnect and receive automatic updates directly from GitHub Releases using [Obtainium](https://github.com/ImranR98/Obtainium).  
+[Obtainium](https://github.com/ImranR98/Obtainium) を使うと、GitHub Releases から直接アプリをインストールし、新しいバージョンの通知・アップデートを受け取ることができます。
 
-[<img src="https://github.com/blob/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="54">](https://imranr.dev)
+[<img src="https://githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="54">](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com)
 
 1. Install **Obtainium** on your Android device. / Android 端末に **Obtainium** をインストールします。
 2. Tap the **Get it on Obtainium** badge above (or add `https://github.com/suemuneK/WGConnect` manually). / 上の **Get it on Obtainium** バッジをタップします（または `https://github.com/suemuneK/WGConnect` を手動追加します）。
