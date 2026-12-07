@@ -1,0 +1,1 @@
+Show "Disconnected (Trusted Wi-Fi)" status when connected to trusted Wi-Fi

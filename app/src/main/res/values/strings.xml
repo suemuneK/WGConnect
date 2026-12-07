@@ -19,6 +19,7 @@
     <string name="physical_network_label">Physical Network (BASE): %1$s</string>
     <string name="vpn_status_connected">VPN Status: Connected (UP)</string>
     <string name="vpn_status_paused">VPN Status: Paused (Auto-resumes on network change)</string>
+    <string name="vpn_status_trusted">VPN Status: Disconnected (Trusted Wi-Fi)</string>
     <string name="vpn_status_disconnected">VPN Status: Disconnected (DOWN)</string>
     <string name="btn_trust_this_wifi">Trust This Wi-Fi</string>
     <string name="toast_wifi_trusted">Added %1$s to trusted Wi-Fi</string>

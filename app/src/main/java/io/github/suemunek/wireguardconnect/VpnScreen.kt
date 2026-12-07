@@ -207,6 +207,7 @@ fun VpnScreen(
                             text = when {
                                 isConnected -> stringResource(R.string.vpn_status_connected)
                                 isVpnPaused -> stringResource(R.string.vpn_status_paused)
+                                isTrustedWifi -> stringResource( R.string.vpn_status_trusted)
                                 else -> stringResource(R.string.vpn_status_disconnected)
                             },
                             style = MaterialTheme.typography.bodyLarge,

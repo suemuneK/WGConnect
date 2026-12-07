@@ -19,6 +19,7 @@
     <string name="physical_network_label">物理回線 (BASE): %1$s</string>
     <string name="vpn_status_connected">VPN状態: 接続中 (UP)</string>
     <string name="vpn_status_paused">VPN状態: 一時停止中（回線切替で自動再開）</string>
+    <string name="vpn_status_trusted">VPN状態: 切断中 (安全なWi-Fi)</string>
     <string name="vpn_status_disconnected">VPN状態: 切断中 (DOWN)</string>
     <string name="btn_trust_this_wifi">このWi-Fiを安全に登録</string>
     <string name="toast_wifi_trusted">%1$s を安全なWi-Fiに登録しました</string>
